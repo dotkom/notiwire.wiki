@@ -2,12 +2,44 @@
 
 ### /api/affiliation/<affiliation>
 
+#### Meeting
+
+|Key|Value|Notes|
+|---|-----|-----|
+
+
+
+#### Servant
+
+#### Coffee
+
+#### Status
+
+|Key|Value|Notes|Always shown|
+|---|-----|-----|------------|
+|status|true/false|Open or not|Yes|
+|updated|ISO 8601 datetime|Last status update|Yes|
 Example: 
 
     {
         "meeting": {
             "message": "Ledig resten av dagen",
-            "free": true
+            "free": true,
+            "meetings": [
+                {
+                    "summary": "appKom",
+                    "start": {
+                        "date": "2015-03-16T17:00:00.000Z",
+                        "pretty": "18:00"
+                    },
+                    "end": {
+                        "date": "2015-03-16T23:00:00.000Z",
+                        "pretty": "00:00"
+                    },
+                    "pretty": "18:00-00:00",
+                    "message": "18 - 24: appKom"
+                }
+            ]
         },
         "servant": {
             "responsible": true,
