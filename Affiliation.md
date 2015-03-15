@@ -50,10 +50,10 @@ Example:
         },
         "servant": {
             "responsible": true,
-            "message": "Kjøkkenansvarlige: Kristine, Kristoffer, Lars G., Lars M.F.",
+            "message": "Christian Duvholt",
             "servants": [
                 {
-                    "summary": "Kjøkkenansvarlige: Kristine, Kristoffer, Lars G., Lars M.F.",
+                    "summary": "Christian Duvholt",
                     "start": {
                         "date": "2015-03-15T23:00:00.000Z",
                         "pretty": "00:00"
@@ -67,11 +67,11 @@ Example:
             ]
         },
         "coffee": {
-            "date": null,
-            "pots": 0
+            "date": "2015-03-15T23:18:51.558Z",
+            "pots": 2
         },
         "status": {
-            "status": null,
-            "updated": null
+            "status": true,
+            "updated": "2015-03-15T23:18:41.233Z"
         }
     }
