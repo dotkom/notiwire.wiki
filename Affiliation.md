@@ -29,14 +29,14 @@
 |Key|Value|Notes|Always shown|
 |---|-----|-----|------------|
 |pots|int|Number of coffee pots brewed today|Yes|
-|date|ISO 8601 datetime|Date of last brewed pot. Null if none|Yes|
+|date|ISO 8601 datetime|Date of last brewed pot. `null` if none|Yes|
 
 #### Status
 
 |Key|Value|Notes|Always shown|
 |---|-----|-----|------------|
 |status|boolean|Open or not|Yes|
-|updated|ISO 8601 datetime|Last status update. Null if none|Yes|
+|updated|ISO 8601 datetime|Last status update. `null` if none|Yes|
 
 
 ***
