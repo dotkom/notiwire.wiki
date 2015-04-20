@@ -25,7 +25,7 @@ Typically used for office status.
 
 ### Coffee
 
-#### /notipi/<affiliation>/coffee
+#### /notipi/\<affiliation\>/coffee
 
 A new coffee pot has been brewed!
 
