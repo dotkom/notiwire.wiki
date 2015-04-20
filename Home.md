@@ -1,1 +1,3 @@
-Welcome to the notiwire2 wiki!
+* [Affiliation](/affiliation)
+* [Cantina](cantina)
+* [Notipi](notipi)
