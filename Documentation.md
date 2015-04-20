@@ -1,2 +1,0 @@
-* Cantina
-* Affilation
