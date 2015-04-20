@@ -1,3 +1,3 @@
-* [Affiliation](/affiliation)
+* [Affiliation](affiliation)
 * [Cantina](cantina)
 * [Notipi](notipi)
