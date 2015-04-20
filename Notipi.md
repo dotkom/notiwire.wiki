@@ -4,7 +4,7 @@
 
 ### Status
 
-#### /notipi/<affiliation>/status
+#### /notipi/\<affiliation\>/status
 
 Typically used for office status.
 
